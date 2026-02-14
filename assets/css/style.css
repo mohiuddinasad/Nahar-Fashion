@@ -4491,7 +4491,6 @@ input[type="button"].btn-block {
   display: block;
 }
 
-
 .navbar {
   position: relative;
   display: flex;
@@ -11547,11 +11546,11 @@ a.text-dark:focus {
 }
 
 .radio-box input[type="radio"]:checked + label {
-  border-color: #C5837C; /* pink/red border */
+  border-color: #c5837c; /* pink/red border */
   color: #000;
 }
-.details .wishlist{
-  color: #C5837C;
+.details .wishlist {
+  color: #c5837c;
   font-size: 14px;
   font-weight: 500;
   margin-bottom: 20px;
@@ -11560,7 +11559,7 @@ a.text-dark:focus {
   gap: 5px;
   text-decoration: none;
 }
-.details .discount_percent p{
+.details .discount_percent p {
   width: 50px;
   height: 27px;
   background-color: #d19c97;
@@ -11569,12 +11568,12 @@ a.text-dark:focus {
   display: flex;
   align-items: center;
   justify-content: center;
-  }
-  .details .total_price b{
-    font-size: 20px;
-  }
+}
+.details .total_price b {
+  font-size: 20px;
+}
 
-  #related_product .related-carousel .owl-next{
+#related_product .related-carousel .owl-next {
   position: absolute;
   top: 50%;
   right: -25px;
@@ -11590,5 +11589,37 @@ a.text-dark:focus {
   cursor: pointer;
   transition: all 0.3s ease;
   z-index: 10;
-  }
+}
+
+#related_product .related-carousel .owl-prev {
+  position: absolute;
+  top: 50%;
+  left: -25px;
+  transform: translateY(-50%);
+  background: #fff;
+  border: 2px solid #e0e0e0;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+#related_product .related-carousel .disabled {
+  visibility: hidden;
+}
+#cart_list .name h6{
+  font-family: var(--font-family-sans-serif);
+  font-size: 16px;
+  font-weight: 600;
+  color: #2d3436;
+  margin-bottom: 5px;
+}
+#cart_list .name span{
+  font-size: 14px;
+  color: #999;
+}
 /************************** End shop details page **************************/

@@ -19,7 +19,7 @@
     toggleNavbarMethod();
     $(window).resize(toggleNavbarMethod);
   });
-  
+
   // Back to top button
   $(window).scroll(function () {
     if ($(this).scrollTop() > 100) {
@@ -64,7 +64,10 @@
     loop: false,
     margin: 16,
     nav: true,
-    
+    navText: [
+      '<i class="fa fa-chevron-left"></i>',
+      '<i class="fa fa-chevron-right"></i>',
+    ],
     autoplay: false,
     smartSpeed: 1000,
     responsive: {
@@ -97,5 +100,17 @@
       }
     }
     button.parent().parent().find("input").val(newVal);
+  });
+
+  $(function () {
+    // First register any plugins
+    
+     FilePond.registerPlugin(FilePondPluginImageTransform);
+
+    // Turn input element into a pond
+    $(".my-pond").filepond({
+      allowMultiple: true,
+      storeAsFile: true,
+    });
   });
 })(jQuery);
